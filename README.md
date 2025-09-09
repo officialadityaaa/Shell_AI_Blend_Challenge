@@ -1,6 +1,6 @@
 # Shell.ai Fuel Blend Properties Prediction Challenge 2023
 
-**🏆 Globa## 🛠️ Technical Implementation
+**[🏆 🛠️ Technical Implementation]
 
 ### Core Technologies
 - **Deep Learning**: PyTorch Lightning, Transformers
@@ -175,7 +175,7 @@ Our winning solution combines several innovative approaches, documented across o
 
 ## How to Run
 
-1.  Clone the repository: `git clone https://github.com/your-username/Shell-AI-Fuel-Blend-Prediction.git`
+1.  Clone the repository: `git clone https://github.com/officialadityaaa/Shell-AI-Fuel-Blend-Prediction.git`
 2.  Install the required packages: `pip install -r requirements.txt`
 3.  Run the notebooks in numerical order in the `/notebooks` directory.
 
