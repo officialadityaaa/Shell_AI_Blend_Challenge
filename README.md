@@ -1,4 +1,4 @@
-# Shell.ai Fuel Blend Properties Prediction Challenge 2023
+# Shell.ai Fuel Blend Properties Prediction Challenge 2025
 
 **[🏆 🛠️ Technical Implementation]
 
