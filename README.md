@@ -5,7 +5,7 @@
 ### Core Technologies
 - **Deep Learning**: PyTorch Lightning, Transformers
 - **Feature Engineering**: NumPy, Pandas, SciPy
-- **Symbolic Regression**: PySR, SymPy
+- **Symbolic Regression**: PySR
 - **ML Tools**: Scikit-learn, PowerTransformer
 - **Validation**: K-Fold CV, Early Stopping
 
